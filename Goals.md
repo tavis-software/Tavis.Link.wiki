@@ -1,0 +1,1 @@
+Provide a place to encapsulate domain specific logic
